@@ -28,7 +28,7 @@ interface TrackUi {
   standalone: true,
   imports: [CommonModule],
   template: `
-    <section class="audio-panel" [style.--c1]="themeColors[0]" [style.--c2]="themeColors[1] ?? themeColors[0]">
+    <section class="audio-panel" [style.--c1]="themeColors[0]" [style.--c2]="themeColors[1]">
       <div class="panel-head">
         <span class="label">Audio</span>
         <span class="hint">Cached waveform preview</span>

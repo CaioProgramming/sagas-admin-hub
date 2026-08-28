@@ -42,6 +42,13 @@ export const routes: Routes = [
           import('./pages/sprite-cutter/sprite-cutter').then(m => m.SpriteCutter),
       },
       {
+        path: 'vinyl-cover-studio',
+        loadComponent: () =>
+          import('./pages/vinyl-cover-studio/vinyl-cover-studio').then(
+            m => m.VinylCoverStudio
+          ),
+      },
+      {
         path: 'staging',
         loadComponent: () =>
           import('./pages/staging/staging').then(m => m.Staging),

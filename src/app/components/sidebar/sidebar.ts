@@ -36,6 +36,10 @@ import { StagingService } from '../../services/staging.service';
           <span class="icon">✂️</span>
           Sprite Cutter
         </a>
+        <a routerLink="/admin/vinyl-cover-studio" routerLinkActive="active" class="nav-item">
+          <span class="icon">💿</span>
+          Vinyl Cover Studio
+        </a>
 
         <div class="nav-divider"></div>
 
