@@ -8,6 +8,11 @@ export const routes: Routes = [
   { path: '', component: LandingPage },
   { path: 'welcome', component: Welcome },
   {
+    path: 'privacy',
+    title: 'Sagas Privacy Policy',
+    loadComponent: () => import('./pages/privacy/privacy').then(m => m.Privacy),
+  },
+  {
     path: 'admin',
     canActivate: [soulKeyGuard, adminInitGuard],
     children: [
